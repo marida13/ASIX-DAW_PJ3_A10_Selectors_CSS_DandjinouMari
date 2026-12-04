@@ -1,0 +1,95 @@
+/*4.1. Aplicamos la misma fuente para todas las etiquetas */
+* {
+  font-family: Roboto Mono;
+}
+
+/*4.2 Le aplicamos estas reglas a todas las etiquetas que esten dentro de la etiqueta body (0 de margen y relleno a los dos lados) */
+body {
+  margin: 0%; 
+  padding-left: 20%;
+  padding-right: 20%;
+}
+
+/* 4.3 El título principal (h1) se verá subrayada, de color turquesa oscuro y en el centro de la pantalla */
+h1 {
+  text-decoration: underline;
+  color: darkcyan;
+  text-align: center;
+}
+
+/* 4.4 - 4.5 Todas las etiquetas que pertenezan a la clase selector (por eso ponemos el punto) serán de color turquesa claro, con relleno y tendran bordes un poco redondeados */
+.selector {
+  color: lightcyan;
+  padding: 5%;
+  border: solid darkcyan 1px;
+  border-radius: 5px;
+}
+
+/* 4.6 El elemento con el id (por eso ponemos la almohadilla) llamado universal sera de un color amarillo pastel */
+#universal { 
+  color: lightgoldenrodyellow;
+}
+
+/* 4.7 Solo los h2 que pertenezcan a la clase selector y el h2 con el id universal tendran un color de fondo turquesa oscuro, un poco de relleno y las esquinas redondeadas */
+
+h2.selector, h2#universal {
+  background-color: darkcyan;
+  padding: 1%;
+  border-radius: 5px;
+}
+
+/* 4.8 Solo las etiquetas span tendrán una "gordura" de 900px y tendran el fondo negro con el texto blanco */
+span {
+  font-weight: 900px;
+  background-color: black;
+  color: white;
+}
+
+/* 4.9 Todos los elementos a que sean hijos directos de algún li, no tendrán ninguna "decoraciónn" */
+li > a {
+  text-decoration: none;
+}
+
+/* 4.10 Todas las etiquetas h3 tendran el fondo de color turquesa oscuro, un poco de relleno y las esquinas un poco redondeadas */
+h3 {
+  background-color: rgba(0, 139, 139, 0.529);
+  padding: 0.5px;
+  border-radius: 5px;
+}
+
+/* 4.11 Los elemtos div que sean hijos/descendientes de algun elemento con el id gallery tendran un ancho del 100% */
+
+#gallery div {
+  width: 100%;
+}
+
+
+/* 4.12 Los elementos img tendrán un ancho del 100% y un borde redondeado turquesa oscuro */
+img {
+  width: 100%;
+  border: solid darkcyan 2px;
+  border-radius: 5px;
+}
+
+/* Le damos estilo a la tabla para que se parezca lo maximo posibke al de la actividad (cambiamos la fuente, le añadimos un borde y cambiamos el tamaño de la fuente, tambien hacemos que ocupe todo el ancho ) */
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border: solid lightcyan 2px;
+  width: 100%;
+  font-size: x-large;
+}
+
+/* Le ponemos un poco de relleno a los td para que se situen un poco mas a la derecha */
+td {
+  padding-left: 25px;
+}
+
+/* Subrayamos todos los td que tengan enfasis */
+td em {
+text-decoration: underline;
+}
+
+/* Le hemos puesto una clase a todas las rows que estaran en color gris para poder aplicar este fondo solo a estos */
+.subrayado {
+  background-color: lightgray;
+}
